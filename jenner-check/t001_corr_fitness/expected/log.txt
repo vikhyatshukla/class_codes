@@ -1,0 +1,33 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data work.fitness;
+5              input @1 Name $8. @10 Gender $1. @12 RunTime 5.2 @18 Age 2. @21 Weight 5.2
+6                  @27 Oxygen_Consumption 5.2 @33 Run_Pulse 3.
+7                  @37 Rest_Pulse 2. @40 Maximum_Pulse 3.;
+8              Performance=260-round(10*runtime + 2*age + 4*(Gender='F'));
+9              datalines;
+41         ;
+42         run;
+
+NOTE: The data set WORK.FITNESS has 31 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44         proc corr data=fitness nosimple outs=nishi;
+45         var  RunTime Age Weight Oxygen_Consumption Run_Pulse Rest_Pulse Maximum_Pulse ;
+46         run;
+NOTE: The data set WORK.NISHI has 10 observations and 9 variables.
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47
+48
+49
+50
