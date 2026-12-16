@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_corr_fitness",
+  "source_file": "Correlation.sas",
+  "source_blob_sha": "39ce6c6527020c1c93678e9801a2c0bedd38a094",
+  "source_commit": "090aabd1d8e9e7149a8919d40c7f7480bbdc173e",
+  "notes": "Fitness DATA step with inline datalines plus PROC CORR (OUTS= Spearman output); script is byte-identical to the source, no edits."
+}
